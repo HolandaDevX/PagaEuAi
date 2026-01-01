@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>PagaEuAí</title>
+</head>
+<body>
+    <main>
+        <h1 class="name_app">PagaEuAí</h1>
+        <p class="paragraph_main">
+            Sabe aquele amigo caloteiro? <br>Agora você pode cobrar ele de forma descontraída.
+        </p>
+
+        <form action="" method="" id="form" class="form">
+            <input type="file" name="input_file" id="input_file" hidden onchange="getFileInput()" required>
+            <label for="input_file" class="label_file">Selecione uma foto
+                <i class="fa-solid fa-file"></i>
+            </label>
+
+            <p id="file_name"></p>
+
+            <input type="text" name="text_animation" id="text_animation" class="input_info" placeholder="E o pix?" required>
+            <input type="text" name="pix_key" id="pix_key" class="input_info" placeholder="Sua chave pix" required>
+        </form>
+
+        <a href="preview.html" class="btn btn_preview">Visualizar</a>
+    </main>
+
+    <script src="script/script.js"></script>
+</body>
+</html>

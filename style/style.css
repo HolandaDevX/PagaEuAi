@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+:root{
+    --primary-color: #423B8A;
+    --font-default: "Roboto", sans-serif;
+}
+
+body{
+    font-family: var(--font-default);
+    font-size: 1.6rem;
+}
+main{
+    padding: 1.6em;
+}
+
+.name_app{
+    margin-bottom: 1em;
+    font-size: 4rem;
+    font-weight: 300;
+    text-align: center;
+}
+
+.paragraph_main{
+    font-size: 2rem;
+    font-weight: 300;
+    text-align: center;
+    line-height: 1.4;
+}
+
+#form{
+    padding: 1.6rem;
+    margin-top: 1em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-color:#423B8A;
+    border-radius: 5px;
+}
+
+.label_file{
+    margin: 1em 0 .4em 0;
+    font-size: 1.65rem;
+    text-align: center;
+    color: white;
+}
+
+.label_file{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 10rem;
+}
+
+.fa-file{
+    margin-top: 1rem;
+    font-size: 5rem;
+}
+
+.input_info{
+    width: 20em;
+    padding: .5em;
+    margin-bottom: .8em;
+    margin-top: .8em;
+    border-radius: 5px;
+    border: none;   
+}
+
+.btn_preview{
+    width: 15em;
+    padding: .8em;
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 1.6em auto;
+    background-color: #423B8A;
+    border-radius: 5px;
+    color: white;
+    box-shadow: 0 4px 4px var(--primary-color);
+}
